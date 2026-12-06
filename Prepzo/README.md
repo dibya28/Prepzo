@@ -32,8 +32,3 @@ Prepzo/
 - Backend APIs for user, resume, and interview workflows
 - AI and speech-service integrations through backend configuration
 
-## Repository Notes
-
-This repository contains the Prepzo frontend and backend source files. Local credentials, Firebase service-account files, uploaded resume files, generated build output, dependencies, and local IDE/Git metadata are excluded.
-
-Do not commit API keys, passwords, service-account JSON files, or user-uploaded documents.
